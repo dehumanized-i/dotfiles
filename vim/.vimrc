@@ -34,7 +34,7 @@ let g:mode_color = {
       \ 's': 5, 'S': 5, "\<C-s>": 5,
       \ 'c': 3, 't': 2 }
 
-" --- Statusline: dark bar with an inverted box for the mode ---
+" --- Statusline: colored bar with a black box for the mode ---
 " mode()[0] collapses 'no', 'niI', 'Rv', 'cv', 'nt', ... to their base mode.
 set laststatus=2
 set noshowmode
@@ -48,9 +48,9 @@ function! s:ModeColor(m, force) abort
     return
   endif
   let s:last_color = l:c
-  highlight StatusLine   ctermfg=7 ctermbg=0 cterm=NONE
+  execute 'highlight StatusLine  ctermfg=0 ctermbg=' . l:c . ' cterm=bold'
+  execute 'highlight ModeSection ctermfg=' . l:c . ' ctermbg=0 cterm=bold'
   highlight StatusLineNC ctermfg=7 ctermbg=8 cterm=NONE
-  execute 'highlight ModeSection ctermfg=0 ctermbg=' . l:c . ' cterm=bold'
   " :terminal windows use their own groups
   highlight! link StatusLineTerm   StatusLine
   highlight! link StatusLineTermNC StatusLineNC

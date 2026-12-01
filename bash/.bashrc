@@ -42,6 +42,8 @@ alias p='poweroff'
 alias u='sudo dnf upgrade --refresh -y'
 alias r='reboot'
 alias c='clear'
+alias ff='fastfetch'
+alias la='ls -la'
 
 # Time & date for the `history` command
 HISTTIMEFORMAT="%Y-%m-%d %T "
