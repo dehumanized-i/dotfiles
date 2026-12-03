@@ -11,7 +11,7 @@ Personal dots for a minimal, keyboard-centric terminal workflow, themed with [gr
 - [nano](https://www.nano-editor.org/)
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch)
 - [starship](https://github.com/starship/starship)
-- 
+
 ## Setup Instructions
 
 1. Install the tools and Stow, plus the [JetBrainsMono Nerd Font](https://www.jetbrains.com/lp/mono/) (in `~/.local/share/fonts` or `/usr/share/fonts`):
