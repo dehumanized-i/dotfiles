@@ -38,7 +38,7 @@ let g:mode_color = {
 " mode()[0] collapses 'no', 'niI', 'Rv', 'cv', 'nt', ... to their base mode.
 set laststatus=2
 set noshowmode
-let &statusline = '%#ModeSection# %{get(g:mode_map, mode()[0], mode())} %* %f %m%r%=%y %l:%c %p%% '
+let &statusline = '%#ModeSection# %{get(g:mode_map, mode()[0], mode())} %* %<%F %m%r%=%y %l:%c %p%% '
 let s:last_color = -1
 
 function! s:ModeColor(m, force) abort
