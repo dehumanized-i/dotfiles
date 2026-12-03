@@ -5,6 +5,14 @@
     },
     "modules": [
         {
+            "type": "title",
+            "color": {
+                "user": "yellow",
+                "at": "white",
+                "host": "yellow"
+            }
+        },
+        {
             "type": "os",
             "key": "OS -->",
             "keyColor": "yellow"
