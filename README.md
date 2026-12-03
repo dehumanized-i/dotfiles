@@ -1,6 +1,6 @@
 # dotfiles
 
-Personal Fedora dots for a minimal, keyboard-centric terminal workflow, themed with [gruvbox-material](https://github.com/sainnhe/gruvbox-material) and managed with [GNU Stow](https://www.gnu.org/software/stow/).
+Personal dots for a minimal, keyboard-centric terminal workflow, themed with [gruvbox-material](https://github.com/sainnhe/gruvbox-material) and managed with [GNU Stow](https://www.gnu.org/software/stow/).
 
 ## My CLI setup
 
@@ -10,13 +10,14 @@ Personal Fedora dots for a minimal, keyboard-centric terminal workflow, themed w
 - [vim](https://github.com/vim/vim)
 - [nano](https://www.nano-editor.org/)
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch)
-
+- [starship](https://github.com/starship/starship)
+- 
 ## Setup Instructions
 
 1. Install the tools and Stow, plus the [JetBrainsMono Nerd Font](https://www.jetbrains.com/lp/mono/) (in `~/.local/share/fonts` or `/usr/share/fonts`):
 
    ```bash
-   sudo dnf install git stow alacritty tmux vim nano btop fastfetch curl
+   sudo apt/dnf install git stow alacritty tmux starship vim nano btop fastfetch curl
    ```
 
 2. Clone the repo:
@@ -31,10 +32,10 @@ Personal Fedora dots for a minimal, keyboard-centric terminal workflow, themed w
 4. Symlink everything, or only the packages you want:
 
    ```bash
-   stow alacritty bash btop fastfetch nano tmux vim   # all
+   stow alacritty bash btop fastfetch nano tmux vim starship  # all
    stow vim tmux                                      # a subset
    ```
 
-5. Adjust the machine-specific values in `bash/.bashrc`: the `/mnt/NuPartition` directory aliases and the SOCKS5 port in `whatsip`.
+5. Adjust the machine-specific values in `bash/.bashrc`: e.g. the `/mnt/NuPartition` directory aliases and the SOCKS5 port in `whatsip`.
 
 To remove a package's symlinks, run `stow -D <package>`.
