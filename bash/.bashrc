@@ -47,3 +47,6 @@ alias la='ls -la'
 
 # Time & date for the `history` command
 HISTTIMEFORMAT="%Y-%m-%d %T "
+
+# starship
+eval "$(starship init bash)"
