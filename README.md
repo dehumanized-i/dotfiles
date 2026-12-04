@@ -14,7 +14,7 @@ Personal dots for a minimal, keyboard-centric terminal workflow, themed with [gr
 
 ## Setup Instructions
 
-1. Install the tools and Stow, plus the [JetBrainsMono Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/JetBrainsMono)) (in `~/.local/share/fonts` or `/usr/share/fonts`):
+1. Install the tools and Stow, plus the [JetBrainsMono Nerd Font](https://github.com/ryanoasis/nerd-fonts/tree/master/patched-fonts/JetBrainsMono) (in `~/.local/share/fonts` or `/usr/share/fonts`):
 
    ```bash
    sudo apt/dnf install git stow neovim alacritty tmux starship vim nano fastfetch curl
