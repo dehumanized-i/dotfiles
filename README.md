@@ -11,13 +11,14 @@ Personal dots for a minimal, keyboard-centric terminal workflow, themed with [gr
 - [nano](https://www.nano-editor.org/)
 - [fastfetch](https://github.com/fastfetch-cli/fastfetch)
 - [starship](https://github.com/starship/starship)
+- [Neovim](https://github.com/neovim/neovim)
 
 ## Setup Instructions
 
 1. Install the tools and Stow, plus the [JetBrainsMono Nerd Font](https://www.jetbrains.com/lp/mono/) (in `~/.local/share/fonts` or `/usr/share/fonts`):
 
    ```bash
-   sudo apt/dnf install git stow alacritty tmux starship vim nano btop fastfetch curl
+   sudo apt/dnf install git stow nvim alacritty tmux starship vim nano btop fastfetch curl
    ```
 
 2. Clone the repo:
@@ -32,7 +33,7 @@ Personal dots for a minimal, keyboard-centric terminal workflow, themed with [gr
 4. Symlink everything, or only the packages you want:
 
    ```bash
-   stow alacritty bash btop fastfetch nano tmux vim starship  # all
+   stow alacritty bash btop fastfetch nano nvim tmux vim starship  # all
    stow vim tmux                                      # a subset
    ```
 
