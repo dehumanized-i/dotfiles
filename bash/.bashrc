@@ -45,7 +45,7 @@ alias v='nvim'
 alias c='clear'
 alias cc='cd && clear'
 alias ff='fastfetch'
-alias la='ls -la'
+alias la='ls -lah'
 alias eza='eza -lah'
 
 # Time & date for the `history` command
